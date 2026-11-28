@@ -45,6 +45,13 @@ body {
   will-change: transform; /* own compositor layer: rings rasterise once, the GPU rotates them */
 }
 
+/* custom dot + ring cursor (src/components/CustomCursor.jsx): hide the native one on mouse devices.
+   !important also overrides the 3D canvas's grab/grabbing cursors. */
+html.custom-cursor,
+html.custom-cursor * {
+  cursor: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .cursor { animation: none; }
   .topo-cluster { animation: none !important; }

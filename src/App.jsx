@@ -7,6 +7,7 @@ import Experience from './components/Experience'
 import Projects from './components/Projects'
 import Accomplishments from './components/Accomplishments'
 import Contact from './components/Contact'
+import CustomCursor from './components/CustomCursor'
 import { profile } from './data/portfolio'
 import { useSmoothScroll } from './lib/useSmoothScroll'
 
@@ -28,6 +29,7 @@ export default function App() {
     // reducedMotion="user": Motion drops transform animations for users who ask for less motion
     <MotionConfig reducedMotion="user">
       <ScrollProgress />
+      <CustomCursor />
       <Navbar />
       <main>
         <Hero />
