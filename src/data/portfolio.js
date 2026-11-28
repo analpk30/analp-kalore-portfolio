@@ -10,7 +10,7 @@ export const profile = {
   location: 'Pune, India',
   email: 'kaloreanalp@gmail.com',
   resumeUrl: '/resume.pdf#toolbar=0&navpanes=0', // opens in the browser's viewer; toolbar hidden (no download button)
-  photo: '', // e.g. '/me.jpg' (put the file in /public); leave empty for initials
+  photo: '/profile.jpg', // file lives in /public; leave empty for initials
   socials: {
     github: 'https://github.com/analpk30',
     linkedin: 'https://www.linkedin.com/in/analp-kalore-0575a821b/',
@@ -36,7 +36,7 @@ export const skills = [
 
 export const experience = [
   {
-    title: 'Tech Analyst',
+    title: 'Software Engineer',
     org: 'Deutsche Bank',
     period: 'Sept 2025 — Present',
     points: [
@@ -50,7 +50,7 @@ export const experience = [
   },
   {
     title: 'B.Tech in Information Technology',
-    org: "JSPM's Rajarshi Shahu College of Engineering",
+    org: 'Pune University',
     period: '2020 — 2024',
     points: [],
     coursework: [
