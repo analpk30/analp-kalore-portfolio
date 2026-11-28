@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-bg: #0a0f1a;
+  --color-surface: #111827;
+  --color-border: #1f2937;
+  --color-accent: #34d399;
+  --color-accent-2: #22d3ee;
+}
+
+html {
+  scroll-padding-top: 5rem;
+  /* hide the page scrollbar (scrolling still works; the top progress bar shows position) */
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  @apply bg-bg text-slate-300 font-sans antialiased;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgb(148 163 184 / 0.07) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+::selection {
+  @apply bg-accent/30 text-white;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+.cursor {
+  animation: blink 1s step-end infinite;
+}
+
+/* hero background: slow contour drift */
+@keyframes topo-spin {
+  to { transform: rotate(360deg); }
+}
+.topo-cluster {
+  will-change: transform; /* own compositor layer: rings rasterise once, the GPU rotates them */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor { animation: none; }
+  .topo-cluster { animation: none !important; }
+}
