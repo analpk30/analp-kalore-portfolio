@@ -118,6 +118,21 @@ export default function Hero() {
           </motion.div>
         </motion.div>
       </div>
+
+      {/* scroll-down indicator: outside the pointer-events-none overlay so it stays clickable */}
+      <a
+        href="#about"
+        aria-label="Scroll to About"
+        className="absolute bottom-6 left-1/2 z-20 hidden -translate-x-1/2 sm:block"
+      >
+        <span className="flex h-14 w-8 justify-center rounded-full border-2 border-slate-500/70 p-1.5 transition-colors hover:border-accent">
+          <motion.span
+            className="h-2.5 w-2.5 rounded-full bg-accent"
+            animate={{ y: [0, 22, 0] }}
+            transition={{ duration: 1.6, repeat: Infinity, ease: 'easeInOut' }}
+          />
+        </span>
+      </a>
     </section>
   )
 }
